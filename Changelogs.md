@@ -33,3 +33,13 @@
   - Removed `category add` (To create a new category, just add an entry as usual, but enter the category name that is not already being used, which is shown as an autocomplete popup)
   - Removed `category delete` (A category with no entries is now automatically deleted)
   - Removed `category show` (There is no reason to list the categories anymore now that it is visible in the other commands)
+
+## Changes to Anonymous Messages
+- Anonymous Messages have been renamed to Whispers.
+- Dedicated commands have been made for creating a Whisper _Link_ for connecting 2 channels, or a Whisper _Solo_ for creating a single channel messager.
+### Command Changes
+- Removed `newroom` (Replaced with `create`)
+- Removed `showrooms` (Replaced with `list`)
+- Removed `deleteroom` (Replaced with `delete`)
+- Removed `showid` (Replaced with `id show`)
+- Remvoed `shuffleid` (Replaced with `id shuffle`)
